@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bouquets — Petal &amp; Bow</title>
+<meta name="description" content="Browse hand-tied bouquets by mood: romantic, birthday, classic white, and just-because. Same-day delivery across Patna.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,450;0,9..144,600;1,9..144,400;1,9..144,500&family=Jost:wght@300;400;500;600&family=Petit+Formal+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .page-banner{background-image:url('https://images.unsplash.com/photo-1639696194673-67b86204b885?fm=jpg&q=75&w=2200&auto=format&fit=crop');}
+</style>
+</head>
+<body>
+
+<header id="siteHeader" class="solid">
+  <div class="wrap">
+    <nav class="mainnav">
+      <a href="index.html" class="brand">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3c2 2 2 5 0 7-2-2-2-5 0-7Z"/><path d="M12 21v-11"/><path d="M12 12c-3-1-5 1-5 4 3 1 5-1 5-4Z"/><path d="M12 12c3-1 5 1 5 4-3 1-5-1-5-4Z"/></svg>
+        Petal &amp; Bow
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html" class="active">Bouquets</a></li>
+        <li><a href="occasions.html">Occasions</a></li>
+        <li><a href="about.html">Our Story</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <a href="https://wa.me/919876543210" class="btn btn-outline btn-sm" target="_blank" rel="noopener">WhatsApp Order</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Menu">☰</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-banner">
+    <div class="wrap">
+      <span class="eyebrow" style="color:var(--gold-light);">The full list</span>
+      <h1 style="margin-top:16px;">Bouquets, tied fresh<br>to what's <em style="color:var(--rose-gold);">in season</em></h1>
+      <p>Every arrangement below is made to order — nothing is pre-tied or held in a cooler. Filter by mood, or just scroll and see what catches your eye.</p>
+    </div>
+  </section>
+
+  <section class="section-dark" style="padding-top:70px;">
+    <div class="wrap">
+
+      <div class="filter-row reveal">
+        <button class="filter-btn active" data-filter="all">All Bouquets</button>
+        <button class="filter-btn" data-filter="romantic">Romantic</button>
+        <button class="filter-btn" data-filter="birthday">Birthday</button>
+        <button class="filter-btn" data-filter="elegant">Classic White</button>
+        <button class="filter-btn" data-filter="everyday">Just Because</button>
+      </div>
+
+      <div class="product-grid reveal-stagger">
+
+        <article class="product-card" data-category="romantic" id="romantic">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1770558057593-e5cc24761dfc?fm=jpg&q=78&w=1200&auto=format&fit=crop" alt="Red rose bouquet wrapped in black paper" loading="lazy"></div>
+          <div class="product-body">
+            <span class="tag">Romantic</span>
+            <h3>Midnight Red</h3>
+            <p>A dozen deep red roses, wrapped in black paper with a satin ribbon. The one people order when words aren't enough.</p>
+            <div class="product-foot">
+              <span class="price">₹1,899</span>
+              <a href="https://wa.me/919876543210?text=Hi!%20I'd%20like%20to%20order%20the%20Midnight%20Red%20bouquet." target="_blank" rel="noopener">Order on WhatsApp →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="birthday" id="birthday">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1631416877446-d000f355d280?fm=jpg&q=78&w=1200&auto=format&fit=crop" alt="Sunflower bouquet wrapped in brown paper" loading="lazy"></div>
+          <div class="product-body">
+            <span class="tag">Birthday</span>
+            <h3>Sunday Bright</h3>
+            <p>Sunflowers and yellow chrysanthemum wrapped in kraft paper. Loud, cheerful, impossible to ignore.</p>
+            <div class="product-foot">
+              <span class="price">₹1,299</span>
+              <a href="https://wa.me/919876543210?text=Hi!%20I'd%20like%20to%20order%20the%20Sunday%20Bright%20bouquet." target="_blank" rel="noopener">Order on WhatsApp →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="elegant" id="elegant">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1557925923-6885735abfb1?fm=jpg&q=78&w=1200&auto=format&fit=crop" alt="White and beige rose bouquet" loading="lazy"></div>
+          <div class="product-body">
+            <span class="tag">Classic White</span>
+            <h3>Ivory Hush</h3>
+            <p>White and beige roses with soft greenery. Quiet, formal, and right for condolences or a first meeting.</p>
+            <div class="product-foot">
+              <span class="price">₹2,199</span>
+              <a href="https://wa.me/919876543210?text=Hi!%20I'd%20like%20to%20order%20the%20Ivory%20Hush%20bouquet." target="_blank" rel="noopener">Order on WhatsApp →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="everyday" id="everyday">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1583228858294-6745cb25969e?fm=jpg&q=78&w=1200&auto=format&fit=crop" alt="Mixed pastel bouquet on wooden table" loading="lazy"></div>
+          <div class="product-body">
+            <span class="tag">Just Because</span>
+            <h3>No Occasion</h3>
+            <p>Whatever's freshest this week, mixed loosely and wrapped simply. Our most-repeated order.</p>
+            <div class="product-foot">
+              <span class="price">₹999</span>
+              <a href="https://wa.me/919876543210?text=Hi!%20I'd%20like%20to%20order%20the%20No%20Occasion%20bouquet." target="_blank" rel="noopener">Order on WhatsApp →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="romantic">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1680563094046-5d846e2c59d1?fm=jpg&q=78&w=1200&auto=format&fit=crop" alt="Pink roses wrapped in pink paper" loading="lazy"></div>
+          <div class="product-body">
+            <span class="tag">Romantic</span>
+            <h3>Blush Note</h3>
+            <p>Pale pink roses wrapped tonally with a soft satin bow. Gentle and a little old-fashioned, in a good way.</p>
+            <div class="product-foot">
+              <span class="price">₹1,649</span>
+              <a href="https://wa.me/919876543210?text=Hi!%20I'd%20like%20to%20order%20the%20Blush%20Note%20bouquet." target="_blank" rel="noopener">Order on WhatsApp →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="everyday">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1497276236755-0f85ba99a126?fm=jpg&q=78&w=1200&auto=format&fit=crop" alt="Pink carnations in a glass vase" loading="lazy"></div>
+          <div class="product-body">
+            <span class="tag">Just Because</span>
+            <h3>Carnation Sweet</h3>
+            <p>Layered pink carnations, full and ruffled. Lasts longer than most — a good pick for a desk or windowsill.</p>
+            <div class="product-foot">
+              <span class="price">₹899</span>
+              <a href="https://wa.me/919876543210?text=Hi!%20I'd%20like%20to%20order%20the%20Carnation%20Sweet%20bouquet." target="_blank" rel="noopener">Order on WhatsApp →</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="ribbon-divider" aria-hidden="true">
+    <svg viewBox="0 0 120 34" fill="none">
+      <path class="r-line" d="M2,17 Q30,4 58,17 Q86,30 118,17" stroke="#c9a25a" stroke-width="1" opacity="0.55"/>
+      <g class="r-bow" transform="translate(60,17)">
+        <path d="M-8,-6 Q-14,0 -8,6 Q-2,0 -8,-6Z" fill="none" stroke="#c9a25a" stroke-width="1"/>
+        <path d="M8,-6 Q14,0 8,6 Q2,0 8,-6Z" fill="none" stroke="#c9a25a" stroke-width="1"/>
+        <circle r="2.3" fill="#c9a25a"/>
+      </g>
+    </svg>
+  </div>
+
+  <section class="cta-band" style="padding:80px 0 100px;">
+    <div class="wrap">
+      <div class="reveal center">
+        <span class="eyebrow" style="justify-content:center;">Not sure which one?</span>
+        <h2 style="margin-top:16px;">Tell us the occasion,<br>we'll <em>pick for you</em>.</h2>
+        <p>Send a note over WhatsApp with the occasion and budget — we'll suggest three options within the hour.</p>
+        <a href="https://wa.me/919876543210" class="btn btn-gold" target="_blank" rel="noopener">Ask on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-col">
+        <div class="foot-brand">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3c2 2 2 5 0 7-2-2-2-5 0-7Z"/><path d="M12 21v-11"/><path d="M12 12c-3-1-5 1-5 4 3 1 5-1 5-4Z"/><path d="M12 12c3-1 5 1 5 4-3 1-5-1-5-4Z"/></svg>
+          Petal &amp; Bow
+        </div>
+        <p>Hand-tied bouquets, delivered fresh across Patna. Small batches, real flowers, same-day delivery.</p>
+      </div>
+      <div class="foot-col">
+        <h5>Explore</h5>
+        <ul>
+          <li><a href="shop.html">Bouquets</a></li>
+          <li><a href="occasions.html">Occasions</a></li>
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h5>Get in Touch</h5>
+        <ul>
+          <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+          <li><a href="mailto:hello@petalandbow.in">hello@petalandbow.in</a></li>
+          <li><a href="https://instagram.com" target="_blank" rel="noopener">@petalandbow</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h5>Hours</h5>
+        <ul>
+          <li style="color:rgba(246,239,228,0.72);font-size:0.9rem;">Tue – Sun, 9am – 8pm</li>
+          <li style="color:rgba(246,239,228,0.72);font-size:0.9rem;">Closed Mondays</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Petal &amp; Bow. All bouquets made to order.</span>
+      <span>Patna &amp; surrounding areas</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+  // pick up #category from a link and pre-filter
+  const hash = window.location.hash.replace('#','');
+  if(hash){
+    const btn = document.querySelector('.filter-btn[data-filter="'+hash+'"]');
+    if(btn) btn.click();
+  }
+</script>
+</body>
+</html>

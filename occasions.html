@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Occasions — Petal &amp; Bow</title>
+<meta name="description" content="Find the right bouquet for the moment — birthdays, anniversaries, weddings, sympathy, and corporate gifting.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,450;0,9..144,600;1,9..144,400;1,9..144,500&family=Jost:wght@300;400;500;600&family=Petit+Formal+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .page-banner{background-image:url('https://images.unsplash.com/photo-1583228858294-6745cb25969e?fm=jpg&q=75&w=2200&auto=format&fit=crop');}
+  .steps-row{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;}
+  .step-mini{text-align:center;padding:0 10px;}
+  .step-mini .num{
+    font-family:'Fraunces',serif;font-style:italic;
+    font-size:2.2rem;color:var(--gold-light);margin-bottom:14px;
+  }
+  .step-mini h4{font-size:1.05rem;margin-bottom:8px;}
+  .step-mini p{font-size:0.9rem;color:rgba(246,239,228,0.62);max-width:32ch;margin:0 auto;}
+  @media (max-width:760px){.steps-row{grid-template-columns:1fr;gap:36px;}}
+</style>
+</head>
+<body>
+
+<header id="siteHeader" class="solid">
+  <div class="wrap">
+    <nav class="mainnav">
+      <a href="index.html" class="brand">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3c2 2 2 5 0 7-2-2-2-5 0-7Z"/><path d="M12 21v-11"/><path d="M12 12c-3-1-5 1-5 4 3 1 5-1 5-4Z"/><path d="M12 12c3-1 5 1 5 4-3 1-5-1-5-4Z"/></svg>
+        Petal &amp; Bow
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Bouquets</a></li>
+        <li><a href="occasions.html" class="active">Occasions</a></li>
+        <li><a href="about.html">Our Story</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <a href="https://wa.me/919876543210" class="btn btn-outline btn-sm" target="_blank" rel="noopener">WhatsApp Order</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Menu">☰</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-banner">
+    <div class="wrap">
+      <span class="eyebrow" style="color:var(--gold-light);">Not sure where to start?</span>
+      <h1 style="margin-top:16px;">Flowers for the<br>moment you're <em style="color:var(--rose-gold);">marking</em></h1>
+      <p>Different moments call for different flowers. Here's how we'd point you, occasion by occasion — then head to the shop to pick one.</p>
+    </div>
+  </section>
+
+  <section class="section-dark" style="padding-top:70px;">
+    <div class="wrap">
+      <div class="occasion-row reveal-stagger">
+
+        <div class="occasion-card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1631416877446-d000f355d280?fm=jpg&q=75&w=500&auto=format&fit=crop" alt="Sunflower bouquet" loading="lazy"></div>
+          <div class="body">
+            <h3>Birthdays</h3>
+            <p>Bright, loud, a little over the top — sunflowers, gerbera, and anything the colour of good news.</p>
+            <a href="shop.html#birthday">See birthday bouquets →</a>
+          </div>
+        </div>
+
+        <div class="occasion-card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1770558057593-e5cc24761dfc?fm=jpg&q=75&w=500&auto=format&fit=crop" alt="Red rose bouquet" loading="lazy"></div>
+          <div class="body">
+            <h3>Anniversaries</h3>
+            <p>Red and deep rose tones, tied close and formal. The bouquet that says you thought about it.</p>
+            <a href="shop.html#romantic">See romantic bouquets →</a>
+          </div>
+        </div>
+
+        <div class="occasion-card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1680563094046-5d846e2c59d1?fm=jpg&q=75&w=500&auto=format&fit=crop" alt="Blush pink rose bouquet" loading="lazy"></div>
+          <div class="body">
+            <h3>Weddings &amp; Engagements</h3>
+            <p>Blush, ivory, and soft greens for bridal parties, welcome tables, or a proposal bouquet. Custom quotes on request.</p>
+            <a href="https://wa.me/919876543210?text=Hi!%20I'd%20like%20to%20ask%20about%20wedding%20flowers." target="_blank" rel="noopener">Ask about wedding orders →</a>
+          </div>
+        </div>
+
+        <div class="occasion-card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1557925923-6885735abfb1?fm=jpg&q=75&w=500&auto=format&fit=crop" alt="White rose bouquet" loading="lazy"></div>
+          <div class="body">
+            <h3>Sympathy &amp; Condolence</h3>
+            <p>White and ivory blooms, kept simple and unwrapped from anything too bright. Delivered with a quiet note if you'd like.</p>
+            <a href="shop.html#elegant">See white bouquets →</a>
+          </div>
+        </div>
+
+        <div class="occasion-card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1497276236755-0f85ba99a126?fm=jpg&q=75&w=500&auto=format&fit=crop" alt="Pink carnation bouquet" loading="lazy"></div>
+          <div class="body">
+            <h3>Office &amp; Corporate</h3>
+            <p>Standing orders for reception desks, client gifting, and event centrepieces. Weekly billing available.</p>
+            <a href="https://wa.me/919876543210?text=Hi!%20I'd%20like%20to%20ask%20about%20corporate%20flower%20orders." target="_blank" rel="noopener">Ask about corporate orders →</a>
+          </div>
+        </div>
+
+        <div class="occasion-card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1583228858294-6745cb25969e?fm=jpg&q=75&w=500&auto=format&fit=crop" alt="Mixed pastel bouquet" loading="lazy"></div>
+          <div class="body">
+            <h3>Just Because</h3>
+            <p>No occasion required. Whatever's freshest this week, mixed loosely and wrapped simply.</p>
+            <a href="shop.html#everyday">See just-because bouquets →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="ribbon-divider" aria-hidden="true">
+    <svg viewBox="0 0 120 34" fill="none">
+      <path class="r-line" d="M2,17 Q30,4 58,17 Q86,30 118,17" stroke="#c9a25a" stroke-width="1" opacity="0.55"/>
+      <g class="r-bow" transform="translate(60,17)">
+        <path d="M-8,-6 Q-14,0 -8,6 Q-2,0 -8,-6Z" fill="none" stroke="#c9a25a" stroke-width="1"/>
+        <path d="M8,-6 Q14,0 8,6 Q2,0 8,-6Z" fill="none" stroke="#c9a25a" stroke-width="1"/>
+        <circle r="2.3" fill="#c9a25a"/>
+      </g>
+    </svg>
+  </div>
+
+  <!-- HOW ORDERING AHEAD WORKS -->
+  <section class="section-panel">
+    <div class="wrap">
+      <div class="section-head center reveal" style="margin-left:auto;margin-right:auto;">
+        <span class="eyebrow" style="justify-content:center;">Planning ahead</span>
+        <h2>Ordering for a date<br>that matters</h2>
+        <p>For weddings, events, or a date you can't miss, give us a little more lead time and we'll hold the flowers for you.</p>
+      </div>
+      <div class="steps-row reveal-stagger">
+        <div class="step-mini">
+          <div class="num">1</div>
+          <h4>Tell us the date and mood</h4>
+          <p>Message us the occasion, date, and rough budget — over WhatsApp or the contact form.</p>
+        </div>
+        <div class="step-mini">
+          <div class="num">2</div>
+          <h4>We confirm within a day</h4>
+          <p>We'll suggest two or three options based on what's in season, with pricing.</p>
+        </div>
+        <div class="step-mini">
+          <div class="num">3</div>
+          <h4>Delivered fresh, on time</h4>
+          <p>Tied the morning of, delivered to the address and time you choose.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band" style="padding:80px 0 100px;">
+    <div class="wrap">
+      <div class="reveal center">
+        <span class="eyebrow" style="justify-content:center;">Still deciding?</span>
+        <h2 style="margin-top:16px;">Send us the occasion —<br>we'll <em>do the rest</em>.</h2>
+        <a href="contact.html" class="btn btn-gold">Start an Order</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-col">
+        <div class="foot-brand">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3c2 2 2 5 0 7-2-2-2-5 0-7Z"/><path d="M12 21v-11"/><path d="M12 12c-3-1-5 1-5 4 3 1 5-1 5-4Z"/><path d="M12 12c3-1 5 1 5 4-3 1-5-1-5-4Z"/></svg>
+          Petal &amp; Bow
+        </div>
+        <p>Hand-tied bouquets, delivered fresh across Patna. Small batches, real flowers, same-day delivery.</p>
+      </div>
+      <div class="foot-col">
+        <h5>Explore</h5>
+        <ul>
+          <li><a href="shop.html">Bouquets</a></li>
+          <li><a href="occasions.html">Occasions</a></li>
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h5>Get in Touch</h5>
+        <ul>
+          <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+          <li><a href="mailto:hello@petalandbow.in">hello@petalandbow.in</a></li>
+          <li><a href="https://instagram.com" target="_blank" rel="noopener">@petalandbow</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h5>Hours</h5>
+        <ul>
+          <li style="color:rgba(246,239,228,0.72);font-size:0.9rem;">Tue – Sun, 9am – 8pm</li>
+          <li style="color:rgba(246,239,228,0.72);font-size:0.9rem;">Closed Mondays</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Petal &amp; Bow. All bouquets made to order.</span>
+      <span>Patna &amp; surrounding areas</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
